@@ -1,5 +1,5 @@
 ## When is my waste being collected?
-  https://github.com/stubduffy/waste-when/blob/a2d01f36a6cc98c64a76703769339a6fbc4fca1d/cal.json#L1-L6
+  https://github.com/stubduffy/waste-when/blob/abfdf1f56eeeeb81d9746f6afa64595c665adf31/cal.json#L1-L6
   
   ### how it works
   - opens the hamburg Abfuhrkalendar on a daily basis, and fills in my details to see the latest dates
